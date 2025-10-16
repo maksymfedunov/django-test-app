@@ -1,7 +1,6 @@
 {% extends "noteapp/base.html" %}
 
 {% block content %}
-
 <div>
     <h1>Profile page: {{user.username}}</h1>
     <img src="{{ user.profile.avatar.url }}" alt="avatar of user"/>
@@ -34,4 +33,3 @@
 </form>
 
 {% endblock content %}
-
